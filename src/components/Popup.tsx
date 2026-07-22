@@ -33,7 +33,7 @@ const CSS_BASE_CLASS = {
 
 const CONTACT_INFO = {
   tel: 'tel:+6281268317567',
-  email: 'mailto:yayasan.flores.penuh.kasih@gmail.com',
+  email: 'mailto:y.florespenuhkasih@gmail.com',
 }
 
 const ANIMATION_BODY = {
